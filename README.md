@@ -1,4 +1,4 @@
-### Hi, I'm Leonhard 👋
+### Hi, I'm Leo 👋
 
 💡 Physicist and PhD researcher at the University of Augsburg  
 🧬 I use magnetic tweezers to investigate forces at the single-molecule level  
